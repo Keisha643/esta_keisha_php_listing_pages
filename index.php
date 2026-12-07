@@ -1,8 +1,8 @@
 <?php
 require_once 'includes/db_connect.php';
 
-$sql = "SELECT * FROM books ORDER BY title ASC";
-$result = $conn->query($sql);
+$bookSql = "SELECT * FROM books ORDER BY title ASC";
+$result = $conn->query($bookSql);
 ?>
 
 <!DOCTYPE html>
